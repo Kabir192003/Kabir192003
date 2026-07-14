@@ -66,9 +66,9 @@ I'm a full-stack developer with a Computer Science degree and an MSc in Interact
 
 ### 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=Kabir192003&theme=solarized-light&hide_border=false&include_all_commits=false&count_private=false)
-![](https://streak-stats.demolab.com/?user=Kabir192003&theme=solarized-light&hide_border=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kabir192003&theme=solarized-light&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api?username=Kabir192003&theme=solarized-light&hide_border=false&include_all_commits=true&count_private=true)
+![](https://streak-stats.demolab.com/?user=Kabir192003&theme=solarized-light&hide_border=false&count_private=true)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kabir192003&theme=solarized-light&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
